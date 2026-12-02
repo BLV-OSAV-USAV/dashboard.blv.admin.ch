@@ -1,5 +1,9 @@
 # Changelog
 
+**1.9.0** (02.12.2026)
+- Neue Funktionen:
+  - [PFAS in pflanzlichen Lebensmitteln](https://www.dashboard.blv.admin.ch/nutrition/food-safety/pfas-in-plant-based-foods)
+
 **1.8.0** (03.07.2026)
 - Neue Funktionen:
   - [Rückstände Pflanzenschutzmittel](https://www.dashboard.blv.admin.ch/nutrition/food-safety/pesticide-residues)
